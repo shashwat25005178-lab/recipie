@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HomeBites – Recipe Blog</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff7ee;
+      color: #333;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: auto;
+      padding-bottom: 50px;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 20px 0;
+      color: #c2551f;
+    }
+
+    /* Search */
+    .search-box {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .search-box input {
+      width: 70%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    /* Recipe Card */
+    .recipe-card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+      margin-bottom: 18px;
+    }
+
+    .recipe-card h3 {
+      margin-top: 0;
+      color: #4e342e;
+    }
+
+    .recipe-card .images {
+      display: flex;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .recipe-card .images img {
+      width: 200px;
+      height: 130px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid #ddd;
+    }
+
+    .rating {
+      margin-top: 8px;
+      font-size: 20px;
+      color: #e0b300;
+    }
+
+    /* Submit Form */
+    .submit-box {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+      margin-top: 30px;
+    }
+
+    .submit-box input,
+    .submit-box textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    .submit-box .img-inputs {
+      display: flex;
+      gap: 10px;
+    }
+
+    .submit-box .img-inputs input {
+      width: 100%;
+    }
+
+    button {
+      background: #c2551f;
+      color: white;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #ffe6d0;
+      padding: 15px;
+      text-align: center;
+      font-weight: bold;
+      margin-top: 40px;
+      border-radius: 12px 12px 0 0;
+    }
+  </style>
+</head>
+
+<body>
+<div class="container">
+
+  <h1>🍽️ HomeBites – Recipe Blog</h1>
+
+  <!-- SEARCH BAR -->
+  <div class="search-box">
+    <input type="search" placeholder="Search recipes... (HTML only)">
+  </div>
+
+  <!-- RECIPE CARD 1 -->
+  <div class="recipe-card">
+    <h3>Fluffy Pancakes</h3>
+    <p>Classic breakfast pancakes that stay soft and golden.</p>
+
+    <div class="images">
+      <img src="recipie1.jpg" alt="Pancake Image 1">
+    </div>
+
+    <div class="rating">★★★★★</div>
+  </div>
+
+  <!-- RECIPE CARD 2 -->
+  <div class="recipe-card">
+    <h3>Tomato Basil Pasta</h3>
+    <p>A warm Italian-style pasta with basil and olive oil.</p>
+
+    <div class="images">
+      <img src="recipie2.jpg" alt="Pasta Image 1">
+    </div>
+
+    <div class="rating">★★★★☆</div>
+  </div>
+
+  <!-- USER SUBMITTED RECIPE -->
+  <div class="submit-box">
+    <h2>Submit Your Recipe</h2>
+
+    <input type="text" placeholder="Recipe Title">
+    <input type="text" placeholder="Ingredients (comma separated)">
+    <textarea rows="4" placeholder="Steps / Instructions"></textarea>
+
+    <p><b>Upload up to 2 image URLs:</b></p>
+    <div class="img-inputs">
+      <input type="text" placeholder="Image URL 1 (mandatory)">
+      <input type="text" placeholder="Image URL 2 (optional)">
+    </div>
+
+    <button>Submit Recipe</button>
+  </div>
+
+  <footer>
+    © 2025 HomeBites – Pure HTML + CSS Version
+  </footer>
+
+</div>
+</body>
+</html>
+
